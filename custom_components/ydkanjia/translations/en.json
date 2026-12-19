@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "scan": {
+        "title": "Scan with the Mobile Home app",
+        "description": "Scan in the 移动爱家 app, approve sign-in, then submit. To replace an expired code, select Refresh and submit. Home Assistant stores the session locally.",
+        "data": {
+          "qr": "Sign-in QR code",
+          "refresh": "Refresh QR code"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach the cloud service. Try again later.",
+      "pending": "Confirm on your phone, then submit again.",
+      "expired": "Scan the new QR code."
+    },
+    "abort": {
+      "cannot_connect": "Cannot reach the cloud service. Try again later.",
+      "already_configured": "Account already configured.",
+      "wrong_account": "Sign in with the original account.",
+      "reauth_successful": "Authorization renewed."
+    }
+  },
+  "entity": {
+    "camera": {
+      "preview": {
+        "name": "Low latency preview"
+      },
+      "live": {
+        "name": "Live audio and video"
+      }
+    },
+    "button": {
+      "up": {
+        "name": "Tilt up"
+      },
+      "down": {
+        "name": "Tilt down"
+      },
+      "left": {
+        "name": "Pan left"
+      },
+      "right": {
+        "name": "Pan right"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.*cache/
+.venv/
+.env*
+.storage/
+.sdk/
+*.apk
+*.db*
+*.log*
+*.mkv
+*.mp4
+*.zip
+secrets.yaml
+configuration.yaml

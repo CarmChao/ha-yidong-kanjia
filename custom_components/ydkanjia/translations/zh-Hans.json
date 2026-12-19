@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "scan": {
+        "title": "用移动爱家扫码登录",
+        "description": "在移动爱家中扫码，确认登录后点击提交。二维码失效时勾选刷新并提交。授权将保存在本机 Home Assistant 中。",
+        "data": {
+          "qr": "登录二维码",
+          "refresh": "刷新二维码"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接移动看家，请稍后重试。",
+      "pending": "尚未完成授权，请在手机确认后再次提交。",
+      "expired": "二维码已更新，请重新扫码。"
+    },
+    "abort": {
+      "cannot_connect": "无法连接移动看家，请稍后重试。",
+      "already_configured": "已添加此账号。",
+      "wrong_account": "请使用原账号扫码。",
+      "reauth_successful": "已重新授权。"
+    }
+  },
+  "entity": {
+    "camera": {
+      "preview": {
+        "name": "低延迟预览"
+      },
+      "live": {
+        "name": "影音直播"
+      }
+    },
+    "button": {
+      "up": {
+        "name": "云台向上"
+      },
+      "down": {
+        "name": "云台向下"
+      },
+      "left": {
+        "name": "云台向左"
+      },
+      "right": {
+        "name": "云台向右"
+      }
+    }
+  }
+}
