@@ -1,8 +1,10 @@
 # 移动看家 · Home Assistant
 
+![移动看家](https://raw.githubusercontent.com/CarmChao/ha-yidong-kanjia/main/custom_components/ydkanjia/brand/icon.png)
+
 通过移动爱家扫码授权，把账号下的摄像头接入 Home Assistant。适用于希望在仪表盘上查看实时画面、听声音或调整云台的用户。无需浏览器常驻、安卓模拟器、摄像头固定 IP 或开放 RTSP。
 
-这是社区维护的非官方云端集成，依赖移动看家的服务和客户端接口。已测试中国移动 **CMCC-V31S** 与 **Home Assistant Core 2026.12.2**。未验证其他型号。
+这是社区维护的非官方云端集成，依赖移动看家的服务和客户端接口。已在 **Home Assistant Core 2026.11.0（ARM64）和 2026.12.2** 上测试中国移动 **CMCC-V31S**。未验证其他型号。
 
 ## 安装
 
@@ -12,12 +14,12 @@
 
 ### 手动安装
 
-1. 从 [Releases](https://github.com/CarmChao/ha-yidong-kanjia/releases) 下载 `ydkanjia-0.1.0.zip` 并解压，把 `custom_components/ydkanjia` 整个目录放入 Home Assistant 配置目录下。确认存在 `/config/custom_components/ydkanjia/manifest.json`。避免多套一层目录。
+1. 从 [Releases](https://github.com/CarmChao/ha-yidong-kanjia/releases) 下载 `ydkanjia-0.1.1.zip` 并解压，把 `custom_components/ydkanjia` 整个目录放入 Home Assistant 配置目录下。确认存在 `/config/custom_components/ydkanjia/manifest.json`。避免多套一层目录。
 2. 重启 Home Assistant。打开 **设置 → 设备与服务 → 添加集成**，搜索 **移动看家**。
 3. 使用手机移动爱家扫描配置窗口里的二维码，确认登录，然后回到 Home Assistant 点击提交。未确认时可以再次提交，过期时勾选刷新二维码并提交。
 4. 打开新增设备，选择低延迟预览或影音直播。重新授权时使用同一账号。
 
-建议使用 Home Assistant Core 2026.12 或更新版本。首次加载需要联网安装 QuickJS-NG，系统架构必须有相应 Python 包。无需安装桌面应用或复制 APK。
+建议使用 Home Assistant Core 2026.11 或更新版本。首次加载需要联网安装 QuickJS-NG，系统架构必须有相应 Python 包。无需安装桌面应用或复制 APK。
 
 ## 实体
 
@@ -29,7 +31,7 @@
 | 影音直播 | Home Assistant 原生直播，支持音轨和录制。V31S 实测为 HEVC 视频和 AAC 音频。客户端需支持对应编码。 |
 | 云台向上、向下、向左、向右 | 点击移动一小步，也可用 `button.press` 自动化。仅适用于支持云台的设备。 |
 
-低延迟预览由 HA 主机解码，持续打开仪表盘会占用处理器和带宽。影音直播有缓冲，无法保证固定延迟。**未提供麦克风对讲**，实机验证时平台 SRT 握手超时。
+若影音直播更流畅，可直接将下方示例的 camera 实体换成影音直播。低延迟预览由 HA 主机解码，持续打开仪表盘会占用处理器和带宽。影音直播有缓冲，无法保证固定延迟。**未提供麦克风对讲**，实机验证时平台 SRT 握手超时。
 
 ### 仪表盘示例
 

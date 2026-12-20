@@ -11,9 +11,9 @@
   "documentation": "https://github.com/CarmChao/ha-yidong-kanjia",
   "integration_type": "hub",
   "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/CarmChao/ha-yidong-kanjia/issues",
   "requirements": [
     "quickjs-ng==0.18.0.2"
   ],
-  "version": "0.1.0",
-  "issue_tracker": "https://github.com/CarmChao/ha-yidong-kanjia/issues"
+  "version": "0.1.1"
 }
