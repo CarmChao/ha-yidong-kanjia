@@ -14,7 +14,7 @@
 
 ### 手动安装
 
-1. 从 [Releases](https://github.com/CarmChao/ha-yidong-kanjia/releases) 下载 `ydkanjia-0.1.1.zip` 并解压，把 `custom_components/ydkanjia` 整个目录放入 Home Assistant 配置目录下。确认存在 `/config/custom_components/ydkanjia/manifest.json`。避免多套一层目录。
+1. 从 [Releases](https://github.com/CarmChao/ha-yidong-kanjia/releases) 下载 `ydkanjia-0.1.2.zip` 并解压，把 `custom_components/ydkanjia` 整个目录放入 Home Assistant 配置目录下。确认存在 `/config/custom_components/ydkanjia/manifest.json`。避免多套一层目录。
 2. 重启 Home Assistant。打开 **设置 → 设备与服务 → 添加集成**，搜索 **移动看家**。
 3. 使用手机移动爱家扫描配置窗口里的二维码，确认登录，然后回到 Home Assistant 点击提交。未确认时可以再次提交，过期时勾选刷新二维码并提交。
 4. 打开新增设备，选择低延迟预览或影音直播。重新授权时使用同一账号。
